@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ibrohimminecraft akademiyasi</title>
+<meta name="claude:search" content="Minecraft uslubidagi hikoya videolarini sun'iy intellekt yordamida yasashni o'rgatadigan sayt. Unda darslik video, olti qadamli jarayon, maslahatlar, Claude uchun nusxa olinadigan promptlar, ElevenLabs teglari va joylashdan oldingi tekshiruv ro'yxati bor. Ko'rinishi yorqin, Minecraft osmoni, o'tlari va tuproq bloklari uslubida.">
+<meta name="description" content="Minecraft uslubidagi hikoya videolarini sun'iy intellekt (Claude) va ElevenLabs yordamida yasashni o'rganing: darslik video, maslahatlar, tayyor promptlar va materiallar.">
+<meta property="og:title" content="Ibrohimminecraft akademiyasi">
+<meta property="og:description" content="Minecraft hikoya videolarini AI bilan yasash: video, maslahatlar va Claude uchun promptlar.">
+<meta property="og:image" content="https://ibrohimminecraft.github.io/poster.jpg">
+<meta property="og:url" content="https://ibrohimminecraft.github.io/">
+<link rel="canonical" href="https://ibrohimminecraft.github.io/">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@600;800&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--sky:light-dark(#8fd0ff,#16243f);--bg:light-dark(#fffdf6,#141a26);--ink:light-dark(#1d1b16,#f3f1ea);--soft:light-dark(#5b564b,#b9b5aa);--grass:#5fb346;--dirt:#8b5a2b;--dirt2:#6e4421;--gold:#ffd23f;--pink:#ff3d7f;--card:light-dark(#ffffff,#1e2534);--line:light-dark(#e8e1cf,#2c3445)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Rubik,system-ui,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(32px,5vw,48px);font-weight:800}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+a{color:inherit}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:10;background:var(--dirt);color:#fff;box-shadow:inset 0 -6px 0 var(--dirt2)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
+nav b{font-family:Rubik;font-weight:800;font-size:20px;margin-right:auto;display:flex;align-items:center;gap:10px}
+nav b i{width:26px;height:26px;background:var(--grass);box-shadow:inset 0 -9px 0 var(--dirt2),inset 0 0 0 3px #0002;display:inline-block}
+nav .links{display:flex;gap:6px;flex-wrap:wrap}
+nav .links a{text-decoration:none;font-weight:800;padding:10px 12px;border-radius:10px;min-height:44px;display:flex;align-items:center}
+nav .links a:hover{background:#ffffff22}
+</style>
+<nav><div class="wrap"><b><i></i>Ibrohimminecraft akademiyasi</b>
+<div class="links scroll"><a href="#video">Video</a><a href="#qadamlar">Qadamlar</a><a href="#maslahatlar">Maslahatlar</a><a href="#promptlar">Promptlar</a><a href="#materiallar">Materiallar</a></div></div></nav>
+
+<style>
+.hero{background:var(--sky);position:relative;padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(36px,5.4vw,58px);font-weight:800}
+.hero p{font-size:19px;max-width:34ch;color:light-dark(#1d2b3f,#d6e2f5)}
+.hero .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.hero .tags span{background:var(--card);border-radius:999px;padding:6px 14px;font-weight:800;font-size:15px}
+.player{background:#111;border-radius:22px;padding:10px;box-shadow:0 18px 0 #0002;position:relative;z-index:2}
+.player video{width:100%;display:block;border-radius:14px;aspect-ratio:16/9;background:#000}
+.ground{height:56px;background:var(--grass);box-shadow:inset 0 -14px 0 #4a9a35;margin-top:-28px;position:relative}
+.ground::after{content:"";position:absolute;left:0;right:0;top:56px;height:28px;background:repeating-linear-gradient(90deg,var(--dirt) 0 28px,var(--dirt2) 28px 56px)}
+.cloud{position:absolute;background:#fff;opacity:.9;height:26px;border-radius:4px}
+.cloud::before{content:"";position:absolute;left:22%;top:-18px;width:46%;height:22px;background:#fff;border-radius:4px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band hero" id="video">
+<div class="cloud" style="width:140px;left:8%;top:40px"></div><div class="cloud" style="width:190px;right:10%;top:70px"></div>
+<div class="wrap">
+<div>
+<h1>Minecraft hikoyalarni sun'iy intellekt bilan yasaymiz</h1>
+<p>G'oyadan tayyor videogacha: ssenariy, ovoz, animatsiya va tekshiruv. Avval videoni ko'ring, keyin pastdagi promptlarni nusxalab, o'zingiz sinab ko'ring.</p>
+<div class="tags"><span>G'oya</span><span>Ssenariy</span><span>Ovoz</span><span>Animatsiya</span><span>Tekshiruv</span></div>
+</div>
+<div class="player"><video controls preload="metadata" poster="poster.jpg" playsinline><source src="video.mp4" type="video/mp4"></video></div>
+</div>
+</header>
+<div class="ground"></div>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:40px}
+.step{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:22px;position:relative}
+.step .n{width:52px;height:52px;display:grid;place-items:center;font:800 24px Rubik;color:#fff;background:var(--c);box-shadow:inset 0 -8px 0 #0003;border-radius:8px;margin-bottom:14px}
+.step h3{font-size:24px;margin-bottom:8px}
+.step p{margin:0;color:var(--soft)}
+.step small{display:block;margin-top:12px;font-weight:800;color:var(--ink)}
+.lead{font-size:19px;max-width:60ch;color:var(--soft);margin:14px 0 0}
+</style>
+<section class="band" id="qadamlar" style="padding-top:84px"><div class="wrap">
+<h2>Bir video olti qadamda tayyor bo'ladi</h2>
+<p class="lead">Har bir videomiz shu yo'ldan o'tadi. Eng ko'p vaqt animatsiya va tekshiruvga ketadi, lekin eng muhimi birinchi qadam: g'oya.</p>
+<div class="steps" id="steps"></div>
+</div></section>
+
+<style>
+.tips{background:var(--grass);color:#10260a}
+.tips h2{color:#10260a}
+.tiplist{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px;margin-top:34px;padding:0;list-style:none}
+.tiplist li{background:light-dark(#ecf8e5,#183214);color:var(--ink);border-radius:16px;padding:20px 22px;box-shadow:0 6px 0 #0002}
+.tiplist b{display:block;font:800 20px Rubik;margin-bottom:6px}
+</style>
+<section class="band tips" id="maslahatlar"><div class="wrap">
+<h2>Tajribadan chiqqan maslahatlar</h2>
+<ul class="tiplist" id="tips"></ul>
+</div></section>
+
+<style>
+.prompts{display:grid;gap:18px;margin-top:34px}
+.pr{background:var(--card);border:2px solid var(--line);border-radius:18px;overflow:hidden}
+.pr header{display:flex;align-items:center;gap:14px;padding:16px 20px;background:light-dark(#fff6d6,#2a2716);flex-wrap:wrap}
+.pr header h3{font-size:22px;margin-right:auto}
+.pr header span{font-size:15px;color:var(--soft);flex-basis:100%}
+.copy{background:var(--pink);color:#fff;border:0;border-radius:12px;padding:10px 18px;font-weight:800;min-height:44px;box-shadow:inset 0 -4px 0 #0003}
+.copy.ok{background:#2f9e44}
+.pr pre{margin:0;padding:18px 20px;font:15px/1.6 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;color:var(--ink)}
+.note{font-size:15px;color:var(--soft);margin-top:10px}
+</style>
+<section class="band" id="promptlar"><div class="wrap">
+<h2>Claude uchun tayyor promptlar</h2>
+<p class="lead">Kvadrat qavs ichidagi joylarni o'zingizniki bilan almashtiring. "Nusxa olish" tugmasini bosing va Claude'ga yuboring.</p>
+<div class="prompts" id="prompts"></div>
+</div></section>
+
+<style>
+.mat{background:var(--dirt);color:#fff}
+.mat h2,.mat h3{color:#fff}
+.matgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:22px;margin-top:34px}
+.box{background:light-dark(#fff8ee,#2a1d12);color:var(--ink);border-radius:18px;padding:22px}
+.box h3{color:var(--ink);font-size:24px;margin-bottom:12px}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:Rubik;font-weight:600}
+td code{background:light-dark(#ffe9a8,#4a3d12);padding:2px 7px;border-radius:6px;font-weight:800;font-size:14px}
+.check label{display:flex;gap:12px;align-items:flex-start;padding:8px 0;min-height:44px;cursor:pointer}
+.check input{width:22px;height:22px;margin-top:3px;accent-color:var(--grass);flex:none}
+.bar{height:14px;background:light-dark(#eadfc9,#3b2c1d);border-radius:8px;overflow:hidden;margin:6px 0 14px}
+.bar i{display:block;height:100%;width:0;background:var(--grass);transition:width .3s}
+.tools{display:flex;flex-wrap:wrap;gap:10px}
+.tools a{background:var(--card);border:2px solid var(--line);border-radius:12px;padding:10px 14px;text-decoration:none;font-weight:800;min-height:44px;display:flex;align-items:center}
+</style>
+<section class="band mat" id="materiallar"><div class="wrap">
+<h2>Materiallar</h2>
+<div class="matgrid">
+<div class="box"><h3>ElevenLabs his teglari</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Teg</th><th>Qachon ishlatiladi</th></tr></thead><tbody id="tagrows"></tbody></table></div>
+<p class="note">Har bir gap boshiga bitta teg qo'ying. Teglar inglizcha yoziladi, matnning o'zi o'zbekcha.</p></div>
+<div class="box check"><h3>Joylashdan oldin tekshiring</h3>
+<div class="bar"><i id="pbar"></i></div><div id="checks"></div>
+<p class="note" id="pnote"></p></div>
+<div class="box"><h3>Ssenariy shabloni</h3>
+<pre id="tpl" style="margin:0;white-space:pre-wrap;font:15px/1.6 ui-monospace,Menlo,Consolas,monospace"></pre>
+<p><button class="copy" data-copy="tpl">Nusxa olish</button></p></div>
+<div class="box"><h3>Kerakli vositalar</h3>
+<div class="tools"><a href="https://claude.ai">Claude — animatsiya va ssenariy</a><a href="https://elevenlabs.io">ElevenLabs — ovoz</a><a href="https://www.instagram.com">Instagram Reels</a><a href="https://www.youtube.com">YouTube Shorts</a></div>
+<p class="note">Kuchli kompyuter shart emas: render bulutda bajariladi. 2–2,5 daqiqalik video odatda 1–1,5 soatda render bo'ladi.</p></div>
+</div></div></section>
+
+<style>
+footer{background:var(--dirt2);color:#f4e7d6;text-align:center;padding:28px 16px;font-weight:600}
+</style>
+<footer>Ibrohimminecraft · hikoyani men o'ylayman, sun'iy intellekt chizadi</footer>
+
+<script>
+{
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const STEPS=[
+['#ff9a1f','G\'oya','Bitta "agar ... bo\'lsa-chi?" savoli. Masalan: ikki shahar o\'rtasida ulkan arg\'imchoq bo\'lsa-chi?','Oxirida burilish bo\'lsin'],
+['#0aa68f','Ssenariy','40–45 qisqa gap. Boshida ilmoq, o\'rtada sir, oxirida kutilmagan yechim.','Har gapga his tegi'],
+['#4f6bff','Ovoz','ElevenLabs\'da ovoz yoziladi. Ortiqcha pauzalar keyin qisqartiriladi.','Ovoz musiqadan baland'],
+['#d97757','Animatsiya','Claude dunyoni kod orqali blokma-blok quradi: uylar, tog\'lar, personajlar va kamera.','~4 800 kadr'],
+['#ff5a5f','Tekshiruv','Kadrlar ko\'rib chiqiladi: kamera devor ichida qolmaganmi, skinlar tiniqmi, yozuvlar teskari emasmi?','Aniq vaqt bilan ayting'],
+['#10b981','Yakun','Musiqa, ovoz effektlari va bittadan katta so\'z chiqadigan subtitrlar qo\'shiladi.','Nom va opisaniya ham']];
+document.getElementById('steps').innerHTML=STEPS.map((s,i)=>`<div class="step" style="--c:${s[0]}"><div class="n">${i+1}</div><h3>${esc(s[1])}</h3><p>${esc(s[2])}</p><small>${esc(s[3])}</small></div>`).join('');
+const TIPS=[
+['Birinchi 3 soniya hal qiladi','Videoni eng g\'alati joydan boshlang: "Bizning shaharda hech kim ovoz chiqarmaydi."'],
+['Oxirida burilish bo\'lsin','Tomoshabin kutmagan yechim videoni ulashishga undaydi: sandiqdan tilla emas, chirigan pitsa chiqadi.'],
+['Ikki qismli hikoyalar','1-qism savol bilan tugasa, odamlar 2-qismni kutib obuna bo\'ladi.'],
+['Bir xil qahramonlar','Ibrohim, Jasur, Sardor har videoda bir xil ko\'rinishda bo\'lsin. Tomoshabin ularni taniydi.'],
+['Subtitr: bitta katta so\'z','Ko\'pchilik ovozsiz ko\'radi. Markazda bittadan katta so\'z o\'qish uchun eng qulay.'],
+['Musiqa ovozdan past','Musiqa ovozdan taxminan 15 dB past bo\'lsin, effektlar esa kam va o\'z joyida.'],
+['Xatoni aniq vaqt bilan ayting','"Yoqmadi" emas, "1:12 da kamera juda yaqin" deb yozing. Tuzatish tez va aniq bo\'ladi.'],
+['Trend musiqasini ilovada qo\'shing','Mashhur qo\'shiqni videoga emas, Instagram Reels\'ning musiqa bo\'limida qo\'shing: mualliflik huquqi buzilmaydi va video tavsiyalarga ko\'proq tushadi.']];
+document.getElementById('tips').innerHTML=TIPS.map(t=>`<li><b>${esc(t[0])}</b>${esc(t[1])}</li>`).join('');
+const PR=[
+['G\'oya topish','Yangi video uchun 10 ta g\'oya',`Men Minecraft uslubidagi qisqa hikoya videolari qilaman (Instagram Reels, YouTube Shorts). Bosh qahramon — Ibrohim, do'stlari Jasur va Sardor.
+Eng ko'p ko'rilgan videolarim: [masalan: "Ustoz mahluq", "Ulkan arg'imchoq"].
+Menga 10 ta yangi g'oya ber. Har biri "Bu shaharda ..." deb boshlansin, bitta g'alati qoida yoki sir bo'lsin va oxirida kutilmagan burilish bo'lsin. Har g'oyani 2 gapda yoz.`],
+['Ssenariy yozish','G\'oyadan ElevenLabs uchun tayyor matn',`Shu g'oya bo'yicha ssenariy yoz: [g'oyangiz].
+- Til: o'zbek (lotin), hikoya Ibrohim tilidan, 1-shaxsda.
+- 40–45 ta qisqa gap, ovoz 2–2,5 daqiqa chiqsin.
+- Har bir qator boshida ElevenLabs his tegi bo'lsin: [excited], [whispers], [scared], [laughs] va hokazo.
+- Birinchi gap ilmoq bo'lsin, oxirida kutilmagan burilish.
+- Ekranda chiqadigan "obuna bo'ling" kabi yozuvlar kerak emas.`],
+['Video yasash','Ovoz tayyor bo\'lgach',`Mana ovoz: [mp3 faylni biriktiring]. Shu ssenariy bo'yicha Minecraft uslubidagi 3D video yasa.
+- Format: [1080×1920 vertikal yoki 1920×1080 gorizontal], 30 kadr/soniya.
+- Joy: [masalan: qizil tomli tosh uylar, favvorali maydon, archazor va qorli tog'lar].
+- Skinlar tiniq bo'lsin, bloklar miltillamasin, eshiklar to'g'ri ishlasin.
+- Subtitr: markazda bittadan katta so'z.
+- Musiqa ovozdan past, effektlar kam.
+- Ovozdagi uzun pauzalarni qisqartir.
+- Video hajmi [60] MB dan oshmasin.`],
+['Tuzatish so\'rash','Tayyor videodagi kamchiliklar uchun',`Videoni ko'rdim, mana tuzatishlar:
+- [0:12] — kamera juda yaqin, Ibrohim to'liq ko'rinmayapti.
+- [0:45] — Sardorning qo'lidagi mashina ko'rinmayapti.
+- [1:30] — bu sahna qorong'i, yorug'roq qil.
+Qolgan joylarini o'zgartirma.`],
+['Nom va opisaniya','Joylash uchun matn',`Shu video uchun nom va opisaniya yoz: [video haqida 2–3 gap].
+- 3 ta nom varianti, qisqa va qiziqtiradigan.
+- Opisaniya: 3–4 gap, oxirida tomoshabinga savol.
+- Oxirida 10–12 ta xeshteg (#minecraft, #ozbekcha va boshqalar).`],
+['Darslik video','Motion dizayn uslubidagi tushuntiruv',`Mana ovoz: [mp3]. Shu matn asosida motion dizayn uslubidagi darslik video yasa: yorqin rangli fonlar, harakatlanuvchi yozuvlar, belgilar, oldingi videolarimdan kadrlar.
+Quvnoq musiqa va ko'proq ovoz effektlari qo'sh. Format: 1920×1080.`]];
+document.getElementById('prompts').innerHTML=PR.map((p,i)=>`<article class="pr"><header><h3>${esc(p[0])}</h3><button class="copy" data-copy="p${i}">Nusxa olish</button><span>${esc(p[1])}</span></header><pre id="p${i}">${esc(p[2])}</pre></article>`).join('');
+const TAGS=[['[excited]','hayajon, quvonch'],['[whispers]','shivirlab, sir aytganda'],['[scared]','qo\'rquv'],['[tense]','tarang, xavotirli lahza'],['[laughs]','kulib'],['[sad]','xafa, g\'amgin'],['[shouting]','baqirib'],['[mysterious]','sirli boshlanish'],['[shocked]','hayratda'],['[calm]','tinch hikoya qilish']];
+document.getElementById('tagrows').innerHTML=TAGS.map(t=>`<tr><td><code>${esc(t[0])}</code></td><td>${esc(t[1])}</td></tr>`).join('');
+document.getElementById('tpl').textContent=`[mysterious] Bizning shaharda ... (g'alati qoida).
+[calm] Hamma bunga ko'nikib qolgan: ...
+[amused] Masalan, ... (kulgili misol).
+[tense] Bir kuni ... (hammasini o'zgartirgan voqea).
+[whispers] Lekin men bir narsani sezdim...
+[determined] O'sha kechasi Jasur bilan ...
+[shocked] Va ma'lum bo'ldiki, ... (burilish).
+[laughs] Faqat Sardor ... (kulgili yakun).`;
+const CH=['Birinchi 3 soniyada qiziq voqea bor','Subtitrlar to\'g\'ri va o\'qiladi','Musiqa ovozni bosib ketmayapti','Kamera hech qayerda devor ichida qolmagan','Yozuvlar va soatlar teskari emas','Fayl hajmi chegaradan oshmaydi','Nom, opisaniya va xeshteglar tayyor','Trend musiqasi ilovada qo\'shildi'];
+const box=document.getElementById('checks');box.innerHTML=CH.map((c,i)=>`<label><input type="checkbox" id="c${i}">${esc(c)}</label>`).join('');
+let saved={};try{saved=JSON.parse(localStorage.getItem('ibm-checks')||'{}')}catch(e){}
+const upd=()=>{const all=[...box.querySelectorAll('input')];const n=all.filter(x=>x.checked).length;document.getElementById('pbar').style.width=(n/all.length*100)+'%';document.getElementById('pnote').textContent=n===all.length?'Hammasi tayyor — joylashingiz mumkin!':`${n} / ${all.length} bajarildi`;
+  const s={};all.forEach(x=>s[x.id]=x.checked);try{localStorage.setItem('ibm-checks',JSON.stringify(s))}catch(e){}};
+box.querySelectorAll('input').forEach(x=>{if(saved[x.id])x.checked=true;x.addEventListener('change',upd)});upd();
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-copy]');if(!b)return;const t=document.getElementById(b.dataset.copy).textContent;try{await navigator.clipboard.writeText(t);b.textContent='Nusxa olindi';b.classList.add('ok')}catch(err){const r=document.createRange();r.selectNodeContents(document.getElementById(b.dataset.copy));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Belgilandi — Ctrl+C bosing'}setTimeout(()=>{b.textContent='Nusxa olish';b.classList.remove('ok')},2200)});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
